@@ -1,6 +1,6 @@
 ![输入图片说明](%E5%9B%BE%E7%89%874.png)
 
-# 🤖 IMAI.WORK —— 开源的 AI 数字员工系统
+# 🤖 IMAI.WORK —— 开源的 AI 获客 数字员工系统
 
 <p align="center">
   <img src="https://img.shields.io/badge/php-%3E%3D7.4-brightgreen" />
