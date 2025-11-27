@@ -1,6 +1,6 @@
-<img src="ReadMepicture/e3878c24-77be-4db1-8046-14cf7e7a0f42.png" alt="IMAI愿景" width="50%" />
+<img src="ReadMepicture/e3878c24-77be-4db1-8046-14cf7e7a0f42.png" alt="IMAI愿景" width="90%" />
 
-<img src="https://update.imai.work/uploads/images/20251127/20251127184259314505623.png" alt="IMAI.WORK开源系统联系方式" width="50%" />
+<img src="https://update.imai.work/uploads/images/20251127/20251127184259314505623.png" alt="IMAI.WORK开源系统联系方式" width="90%" />
 
 
 # 🤖 IMAI.WORK —— 开源的 AI 数字员工系统
