@@ -10,6 +10,7 @@ use app\common\model\human\HumanAudio;
 use app\common\model\human\HumanTask;
 use app\common\model\human\HumanVideoTask;
 use app\common\model\human\HumanVoice;
+use app\common\model\ModelConfig;
 use app\common\model\user\User;
 use app\common\model\user\UserTokensLog;
 use app\common\service\FileService;
@@ -331,6 +332,48 @@ class HumanLogic extends ApiLogic
                     if ($status == 30){
                         $item->result_url   = FileService::downloadFileBySource($data['video_url'], 'video');
                         $item->audio_url   = FileService::downloadFileBySource($data['audio_urls'][0], 'audio');
+
+                        $user = User::find( $item->user_id);
+                        $unit = ModelConfig::where('scene', 'human_video_chanjing')->value('score', 0);
+                        $duration = $data['duration'] ?? 1;
+                        $points = round($duration * $unit,2);
+                        $newpoints = UserTokensLog::where('user_id', $item->user_id)->where('change_type', AccountLogEnum::TOKENS_DEC_HUMAN_VIDEO_CHANJING)->where('task_id',  $item->task_id )->value('change_amount') ?? 0;
+
+                        $sl = $newpoints - $points ;
+                        if ($sl > 0) {
+                            //调整可用余额
+                            $kf = '克隆数字人视频预扣费超额扣费退费：'.$sl.'算力';
+                            $user->tokens += $sl;
+                            $user->save();
+                            //记录日志
+                            AccountLogLogic::add(
+                                $user->id,
+                                AccountLogEnum::TOKENS_INC_HUMAN,
+                                AccountLogEnum::INC,
+                                $sl,
+                                1,
+                                '',
+                                $kf
+
+                            );
+                        } else {
+                            $sl =  $points - $newpoints ;
+                            $kf = '克隆数字人视频预扣费补足费用补扣：'.$sl.'算力';
+                            $user->tokens -= $sl;
+                            $user->save();
+                            //记录日志
+                            AccountLogLogic::add(
+                                $user->id,
+                                AccountLogEnum::TOKENS_DEC_HUMAN_EXT,
+                                AccountLogEnum::DEC,
+                                $sl,
+                                1,
+                                '',
+                                $kf
+                            );
+                        }
+
+
                     }
                     $item->remark = $data['msg'] ?? '';
                 }

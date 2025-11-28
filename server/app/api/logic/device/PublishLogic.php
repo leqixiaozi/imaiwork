@@ -200,23 +200,6 @@ class PublishLogic extends SvBaseLogic
                 $days = ceil($account['count'] / $params['publish_frep']);
                 $times = \app\api\logic\device\TaskLogic::getTimes($time_config, date('Y-m-d', time()), $days);
 
-                // if ($account['type'] == 1) {
-                //     $find = AiWechat::where('wechat_id', $account['account'])->where('user_id', self::$uid)->limit(1)->findOrEmpty();
-                //     if ($find->isEmpty()) {
-                //         throw new \Exception('帐号不存在');
-                //     }
-                //     $find = $find->toArray();
-                //     $account = array_merge($account, $find);
-                // } else {
-
-                //     $find = SvAccount::where('account', $account['account'])->where('user_id', self::$uid)->limit(1)->findOrEmpty();
-                //     if ($find->isEmpty()) {
-                //         throw new \Exception('帐号不存在');
-                //     }
-                //     $find = $find->toArray();
-                //     $account = array_merge($account, $find);
-                // }
-
                 $find = SvAccount::where('account', $account['account'])->where('type', $account['type'])->where('user_id', self::$uid)->limit(1)->findOrEmpty();
                 if ($find->isEmpty()) {
                     throw new \Exception('帐号不存在');
@@ -894,7 +877,7 @@ class PublishLogic extends SvBaseLogic
                         ->group('publish_account_id')->select();
                 })
                 ->select()->toArray();
-            //            print_r(Db::getLastSql());die;
+            //print_r(Db::getLastSql());die;
             // print_r("count: " . count($accounts));
             $insertData = [];
             $videoIds = [];
@@ -1062,11 +1045,22 @@ class PublishLogic extends SvBaseLogic
         $timeConfig = json_decode($account['time_config'], true);
 
         $startDate = $account['publish_start'];
-        for ($i = 0; $i < ceil($account['count'] / $account['publish_frep']); $i++) {
+        for ($i = 0; $i <= ceil($account['count'] / $account['publish_frep']); $i++) {
             foreach ($timeConfig as $time) {
+                $startDate = $account['publish_start'];
+                $startDate = date('Y-m-d', strtotime("{$startDate} +" . $i . " day"));
+
                 $tmps = explode('-', $time);
                 $st = strtotime(date('Y-m-d H:i:s', strtotime("{$startDate} {$tmps[0]}")));
                 $et = strtotime(date('Y-m-d H:i:s', strtotime("{$startDate} {$tmps[1]}")));
+
+                if ($st < time() || $et < time()) {
+                    $startDate = date('Y-m-d', strtotime("{$startDate} +" . ($i + 1) . " day"));
+                    $st = strtotime(date('Y-m-d H:i:s', strtotime("{$startDate} {$tmps[0]}")));
+                    $et = strtotime(date('Y-m-d H:i:s', strtotime("{$startDate} {$tmps[1]}")));
+                }
+
+
                 $interval = floor(($et - $st) / 4);
                 $xhsPublishTime = date('Y-m-d H:i:s', $st + ($interval * 0));
                 $dyPublishTime = date('Y-m-d H:i:s', $st + ($interval * 1));
@@ -1087,13 +1081,19 @@ class PublishLogic extends SvBaseLogic
                     }
                 }
 
-                $times[3][] = $xhsPublishTime;
-                $times[4][] = $dyPublishTime;
-                $times[5][] = $ksPublishTime;
-                $times[1][] = $vtPublishTime;
+                $times[3][] = !in_array($xhsPublishTime, $times[3]) ? $xhsPublishTime : date('Y-m-d H:i:s', strtotime($xhsPublishTime) + (($i + 1)  * 86400));
+                $times[4][] = !in_array($dyPublishTime, $times[4]) ? $dyPublishTime :  date('Y-m-d H:i:s', strtotime($dyPublishTime) + (($i + 1)  * 86400));
+                $times[5][] = !in_array($ksPublishTime, $times[5]) ? $ksPublishTime :  date('Y-m-d H:i:s', strtotime($ksPublishTime) + (($i + 1)  * 86400));
+                $times[1][] = !in_array($vtPublishTime, $times[1]) ? $vtPublishTime :  date('Y-m-d H:i:s', strtotime($vtPublishTime) + (($i + 1)  * 86400));
             }
-            $startDate = date('Y-m-d', strtotime("{$startDate} +1 day"));
+            sort($times[3]);
+            sort($times[4]);
+            sort($times[5]);
+            sort($times[1]);
+
+            //$startDate = date('Y-m-d', strtotime("{$startDate} +1 day"));
         }
+        //print_r($times);die;
         return $times;
     }
 
@@ -1355,7 +1355,7 @@ class PublishLogic extends SvBaseLogic
             }
             // 循环匹配（以media_url的长度为基准）
             for ($i = 0; $i < $mediaUrlCount; $i++) {
-                if(count($mergedArray) == $account['count']){
+                if (count($mergedArray) == $account['count']) {
                     continue;
                 }
                 $topic =  $copywritingCount == 0 ? [] : ($media_copywriting[$i % $copywritingCount]['topic'] ?? []);

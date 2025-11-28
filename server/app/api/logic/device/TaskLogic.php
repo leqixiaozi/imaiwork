@@ -103,7 +103,7 @@ class TaskLogic extends ApiLogic
         return [false, $find->toArray()];
     }
 
-    public static function getTimes(array $timeConfigs, string $startDate, int $days, array $customDates = [])
+    public static function getTimes(array $timeConfigs, string $startOrgDate, int $days, array $customDates = [])
     {
         $resTimes = [];
         if (!empty($customDates)) {
@@ -130,32 +130,42 @@ class TaskLogic extends ApiLogic
                 }
             }
         } else {
-            for ($i = 1; $i <= $days; $i++) {
-                //$timeConfig = isset($timeConfigs[$i - 1]) ? $timeConfigs[$i - 1] : $timeConfigs[0];
+            $start_times = [];
+            for ($i = 0; $i < $days; $i++) {
                 foreach ($timeConfigs as $time) {
+                    $startDate = $startOrgDate;
+                    $startDate = date('Y-m-d', strtotime("{$startDate} +" . $i . " day"));
+
                     $time = explode('-', $time);
                     $newStartTime = $startDate . ' ' . $time[0] . ':00';
+                    if(strtotime($newStartTime) < time()){
+                        $startDate = date('Y-m-d', strtotime("{$startDate} +" . ($i + 1) ." day"));
+                        $newStartTime = $startDate . ' ' . $time[0] . ':00';
+                    }
                     $newEndTime = $time[1] == '00:00' ? date('Y-m-d 00:00:00', strtotime("{$startDate} +1 day")) : $startDate . ' ' . $time[1] . ':00';
+
                     if (count($time) != 2) {
                         throw new \Exception('任务执行时间区间格式错误');
                     }
                     if (strtotime($newStartTime) >= strtotime($newEndTime)) {
                         throw new \Exception('任务执行时间区间结束时间不能小于开始时间1');
                     }
-                    // if (strtotime($newStartTime) < time()) {
-                    //     //throw new \Exception('任务执行时间区间不能小于当前时间');
-                    //     continue;
-                    // }
+
+                    if (in_array($newStartTime, $start_times)) {
+                        continue;
+                    }
+                    $start_times[] = $newStartTime;
 
                     $resTimes[] = [
                         'start_time' => strtotime($newStartTime),
                         'end_time' => strtotime($newEndTime),
                     ];
                 }
-                $startDate = date('Y-m-d', strtotime("{$startDate} +1 day"));
+                //$startDate = date('Y-m-d', strtotime("{$startDate} +1 day"));
             }
+            array_multisort(array_column($resTimes, 'start_time'), SORT_ASC, $resTimes);
         }
-
+        //print_r($resTimes);die;
         return $resTimes;
     }
 

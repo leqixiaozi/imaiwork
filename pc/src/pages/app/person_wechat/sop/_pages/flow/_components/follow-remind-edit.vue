@@ -16,7 +16,7 @@
             </ElFormItem>
             <ElFormItem label="时间规则" prop="send_time">
                 <div class="flex items-center gap-x-2 text-xs">
-                    <span>停留超过</span>
+                    <span>{{ formData.status == 0 ? "停留超过" : "沉默超过" }}</span>
                     <ElInputNumber v-model="formData.judgment" size="small"></ElInputNumber>
                     <span>天后，次日</span>
                     <ElTimePicker

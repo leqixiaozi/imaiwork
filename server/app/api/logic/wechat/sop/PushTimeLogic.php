@@ -125,6 +125,9 @@ class PushTimeLogic extends ApiLogic
         // 执行查询并获取结果
         $results = $query->select()->toArray();
 
+        if (empty($results)){
+            return [];
+        }
         // 组织成多维数组
         $groupedResults = [];
         $pushDay = '';
@@ -149,7 +152,6 @@ class PushTimeLogic extends ApiLogic
         // 获取最大 orderDay
         $maxOrderDay = max(array_keys($groupedResults));
 
-        // 构建最终结果，确保从 0 到 maxOrderDay 都有项
        // 构建最终结果，确保从 0 到 maxOrderDay 都有项
        $finalResults = [];
        for ($i = 0; $i <= $maxOrderDay; $i++) {

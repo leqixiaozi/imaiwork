@@ -23,7 +23,7 @@
                         <el-option label="全部" value="" />
                         <el-option label="等待处理" value="1" />
                         <el-option label="生成中" value="2" />
-                        <el-option label="生成成功" value="3" />
+                        <el-option label="已生成" value="3" />
                     </el-select>
                 </el-form-item>
                 <el-form-item label="创作时间">
@@ -68,7 +68,7 @@
                             <el-tag type="warning">生成中</el-tag>
                         </template>
                         <template v-else-if="row.status == 3">
-                            <el-tag type="success">生成成功</el-tag>
+                            <el-tag type="success">已生成</el-tag>
                         </template>
                     </template>
                 </el-table-column>

@@ -47,7 +47,15 @@ class TokensLogLists extends BaseAdminDataLists implements ListsSearchInterface
             ->select()
             ->each(function ($item) use ($tokensLists) {
                 $item['avatar']         = FileService::getFileUrl($item['avatar']);
-                $item['type_name']      = ModelConfig::where('code', $item['change_type'])->value('name') ?? '充值';
+                if (!in_array($item['change_type'],[5060,9100])){
+                    $item['type_name']      = ModelConfig::where('code', $item['change_type'])->value('name') ?? '充值';
+                }else{
+                    $change_type = [
+                        '9100'=>'数字人视频合成退费',
+                        '5060'=>'数字人视频合成补扣'
+                    ];
+                    $item['type_name']      =  $change_type[$item['change_type']] ?? '充值';
+                }
                 $item['extra']          = json_decode($item['extra'], true) ?? [];
                 $item['cast_unit']      = '';
 

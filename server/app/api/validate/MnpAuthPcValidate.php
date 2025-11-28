@@ -3,7 +3,6 @@
 
 namespace app\api\validate;
 
-use app\common\enum\LoginEnum;
 use app\common\enum\user\UserTerminalEnum;
 use app\common\model\user\UserSession;
 use app\common\service\ConfigService;
@@ -21,7 +20,7 @@ class MnpAuthPcValidate extends BaseValidate
         'terminal' => 'require|in:' . UserTerminalEnum::WECHAT_MMP . ',' . UserTerminalEnum::WECHAT_OA . ','
                       . UserTerminalEnum::H5 . ',' . UserTerminalEnum::PC . ',' . UserTerminalEnum::IOS .
                       ',' . UserTerminalEnum::ANDROID,
-        'scene' => 'require|in:' . LoginEnum::MNP_AUTH_LOGIN . '|checkConfig',
+//        'scene' => 'require|in:' . LoginEnum::MNP_AUTH_LOGIN . '|checkConfig', TODO 暂时删除无效验证，待完善
         'account' => 'require',
         'token' =>'require|checkToken',
         'auth_key' => 'require'

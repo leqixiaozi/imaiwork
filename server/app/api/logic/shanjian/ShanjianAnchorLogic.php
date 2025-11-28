@@ -167,7 +167,7 @@ class ShanjianAnchorLogic extends ApiLogic
                     $item->status = ($data['status'] == 'succeed') ? 3 : 2;
                     // TODO 失败退费
                     if ($item->status == 2) {
-                        self::refundTokens($item->user_id, $item->anchor_id, $data['taskId'], 'human_avatar_shanjian');
+                        self::refundTokens($item->user_id, $data['taskId'], $data['task_id'], 'human_avatar_shanjian');
                         $item->remark = $data['errorMessage'];
                     }else{
                         $item->anchor_id = $data['result']['virtualmanId'] ;
@@ -217,7 +217,7 @@ class ShanjianAnchorLogic extends ApiLogic
      * @param string $type
      * @return bool
      */
-    public static function refundTokens(int $userId, string $id, string $taskId, string $type): bool
+    public static function refundTokens(int $userId, string $result_id, string $taskId, string $type): bool
     {
 
         try {
@@ -228,20 +228,17 @@ class ShanjianAnchorLogic extends ApiLogic
             };
             // 请求查询接口
             $requestParams = [
-                'taskId' => $taskId
+                'taskId' => $result_id,
+                'task_id' => $taskId
             ];
             $response = \app\common\service\ToolsService::Shanjian()->status($requestParams);
             if (isset($response['code']) && $response['code'] == 10000) {
                 return true;
             }
-
             $count = UserTokensLog::where('user_id', $userId)->where('change_type', $typeID)->where('action', 2)->where('task_id', $taskId)->count();
-
             //查询是否已返还
             if (UserTokensLog::where('user_id', $userId)->where('change_type', $typeID)->where('action', 1)->where('task_id', $taskId)->count() < $count) {
-
                 $points = UserTokensLog::where('user_id', $userId)->where('change_type', $typeID)->where('task_id', $taskId)->value('change_amount') ?? 0;
-
                 AccountLogLogic::recordUserTokensLog(false, $userId, $typeID, $points, $taskId);
             }
 
@@ -261,7 +258,7 @@ class ShanjianAnchorLogic extends ApiLogic
                     $item->status = ($data['status'] == 'succeed') ? 6 : 5;
                     // TODO 失败退费
                     if ($item->status == 5) {
-                        self::refundTokens($item->user_id, $item->anchor_id, $data['taskId'], 'human_voice_shanjian');
+                        self::refundTokens($item->user_id,  $data['taskId'],$data['task_id'], 'human_voice_shanjian');
                         $item->remark = $data['errorMessage'];
                     }else{
                         $item->voice_id = $data['result']['speakerId'] ?? '';

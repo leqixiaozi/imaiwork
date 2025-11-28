@@ -1,7 +1,7 @@
 <?php
 return [
     // 系统版本号
-    'version'               => '2.5.1',
+    'version'               => '2.5.2',
 
     // 官网
     'website'               => [

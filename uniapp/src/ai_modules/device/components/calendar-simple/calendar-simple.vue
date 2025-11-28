@@ -69,43 +69,56 @@ const getDay = computed(() =>
     uni.$u.timeFormat(selectedDate.value ? new Date(selectedDate.value) : new Date(), "yyyy年mm月dd日")
 );
 
-const weekDays = ["日", "一", "二", "三", "四", "五", "六"];
-
-// 根据当前时间获取前、后三天时间
 const getDays = computed(() => {
+    const centerDate = selectedDate.value
+        ? new Date(selectedDate.value.replace(/-/g, "/"))
+        : new Date();
     const today = new Date();
+    const todayDateString = uni.$u.timeFormat(today, "yyyy-mm-dd");
+
     const days: Day[] = [];
 
     // 获取前3天
     for (let i = 3; i > 0; i--) {
-        const date = new Date(today);
-        date.setDate(today.getDate() - i);
+        const date = new Date(centerDate);
+        date.setDate(centerDate.getDate() - i);
+        const dateString = uni.$u.timeFormat(date, "yyyy-mm-dd");
         days.push({
-            date: uni.$u.timeFormat(date, "yyyy-mm-dd"),
+            date: dateString,
             day: uni.$u.timeFormat(date, "dd"),
-            isToday: false,
+            isToday: dateString === todayDateString,
         });
     }
 
-    // 添加今天
+    // 添加中间日期
+    const centerDateString = uni.$u.timeFormat(centerDate, "yyyy-mm-dd");
     days.push({
-        date: uni.$u.timeFormat(today, "yyyy-mm-dd"),
-        day: uni.$u.timeFormat(today, "dd"),
-        isToday: true,
+        date: centerDateString,
+        day: uni.$u.timeFormat(centerDate, "dd"),
+        isToday: centerDateString === todayDateString,
     });
 
     // 获取后3天
     for (let i = 1; i <= 3; i++) {
-        const date = new Date(today);
-        date.setDate(today.getDate() + i);
+        const date = new Date(centerDate);
+        date.setDate(centerDate.getDate() + i);
+        const dateString = uni.$u.timeFormat(date, "yyyy-mm-dd");
         days.push({
-            date: uni.$u.timeFormat(date, "yyyy-mm-dd"),
+            date: dateString,
             day: uni.$u.timeFormat(date, "dd"),
-            isToday: false,
+            isToday: dateString === todayDateString,
         });
     }
 
     return days;
+});
+
+const weekDays = computed(() => {
+    const daysOfWeek = ["日", "一", "二", "三", "四", "五", "六"];
+    return getDays.value.map(day => {
+        const date = new Date(day.date.replace(/-/g, "/"));
+        return daysOfWeek[date.getDay()];
+    });
 });
 
 const selectDate = (date: string) => {

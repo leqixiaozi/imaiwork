@@ -153,7 +153,7 @@ const loadingText = ref("");
 
 // 通用上传要求
 const commonUploadRequirements: UploadRequirement = {
-    resolution: `${commonUploadLimit.minResolution}P-${commonUploadLimit.maxResolution}P`,
+    resolution: `${commonUploadLimit.minWidthResolution}P-${commonUploadLimit.maxWidthResolution}P`,
     fileSize: commonUploadLimit.size,
 };
 
@@ -282,7 +282,8 @@ const startUpload = async () => {
     // 开始上传
     const { upload } = useUpload({
         size: commonUploadLimit.size,
-        resolution: [commonUploadLimit.minResolution, commonUploadLimit.maxResolution],
+        widthResolution: [commonUploadLimit.minWidthResolution, commonUploadLimit.maxWidthResolution],
+        heightResolution: [commonUploadLimit.minHeightResolution, commonUploadLimit.maxHeightResolution],
         duration: [commonUploadLimit.videoMinDuration, commonUploadLimit.videoMaxDuration],
         extension: SUPPORTED_EXTENSIONS,
         async onSuccess(res) {

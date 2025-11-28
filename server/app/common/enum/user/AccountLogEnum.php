@@ -166,6 +166,9 @@ class AccountLogEnum
     const TOKENS_DEC_HUMAN_VOICE_SHANJIAN = 5031;
     const TOKENS_DEC_HUMAN_VIDEO_SHANJIAN = 5032;
 
+    const TOKENS_DEC_HUMAN_EXT = 5060;
+
+
 
     const TOKENS_DEC_VIDEO_CLIP = 5101;
 
@@ -193,6 +196,7 @@ class AccountLogEnum
     /**
      * 用户算力增加类型
      */
+    const TOKENS_INC_HUMAN = 9100;
     const TOKENS_INC_REGISTER = 9101;
     const TOKENS_INC_ADMIN = 9102;
     const TOKENS_INC_RECHARGE = 9103;
@@ -291,6 +295,7 @@ class AccountLogEnum
         self::TOKENS_DEC_HUMAN_AVATAR_SHANJIAN,
         self::TOKENS_DEC_HUMAN_VOICE_SHANJIAN,
         self::TOKENS_DEC_HUMAN_VIDEO_SHANJIAN,
+        self::TOKENS_DEC_HUMAN_EXT,
         self::TOKENS_DEC_DOUBAO_TEXT_TO_POSTERIMAGE,
         self::TOKENS_DEC_SPH_ADD_WECHAT,
         self::TOKENS_DEC_SPH_ADD_FRIENDS,
@@ -316,6 +321,7 @@ class AccountLogEnum
     const TOKENS_INC = [
         self::TOKENS_INC_ADMIN,
         self::TOKENS_INC_RECHARGE,
+        self::TOKENS_INC_HUMAN,
         self::TOKENS_INC_CARDCODE_GIVE,
     ];
 
@@ -359,6 +365,7 @@ class AccountLogEnum
 
 
             self::TOKENS_INC_REGISTER               => '注册增加算力',
+            self::TOKENS_INC_HUMAN                  => '数字人视频合成退费',
             self::TOKENS_INC_ADMIN                  => '平台增加算力',
             self::TOKENS_INC_RECHARGE               => '购买算力加油包',
             self::TOKENS_DEC_ADMIN                  => '平台减少算力',
@@ -435,6 +442,7 @@ class AccountLogEnum
             self::TOKENS_DEC_HUMAN_AVATAR_SHANJIAN => '口播混剪形象克隆扣费减少算力',
             self::TOKENS_DEC_HUMAN_VOICE_SHANJIAN  => '口播混剪音色克隆扣费减少算力',
             self::TOKENS_DEC_HUMAN_VIDEO_SHANJIAN  => '口播混剪视频克隆扣费减少算力',
+            self::TOKENS_DEC_HUMAN_EXT             => '数字人视频合成补扣',
 
 
             self::TOKENS_DEC_SPH_ADD_WECHAT        => '视频号获客减少算力',

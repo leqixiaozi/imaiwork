@@ -121,7 +121,7 @@
                         <ElFormItem>
                             <template #label>
                                 <div class="flex items-center gap-2 text-white">
-                                    <span>生成模型</span>
+                                    <span>生成规格</span>
                                 </div>
                             </template>
                             <resolution-select :model="formData.model" @update:resolution="handleResolutionChange" />

@@ -4,7 +4,8 @@ import { DigitalHumanModelVersionEnum } from "../enums";
 
 interface Options {
     size?: number; // 单位M
-    resolution?: number[];
+    widthResolution?: number[];
+    heightResolution?: number[];
     duration?: number[];
     extension?: any[];
     maxDuration?: number; // 最大时长，单位秒
@@ -17,9 +18,11 @@ interface Options {
 export const commonUploadLimit = {
     size: 300,
     // 最小分辨率
-    minResolution: 360,
+    minWidthResolution: 360,
     // 最大分辨率
-    maxResolution: 2000,
+    maxWidthResolution: 2000,
+    minHeightResolution: 360,
+    maxHeightResolution: 2000,
     // 最小时长
     videoMinDuration: 30,
     // 最大时长
@@ -72,7 +75,8 @@ export const uploadLimit: any = {
 export const useUpload = (options: Options) => {
     const {
         size = 100,
-        resolution = [0, 2048],
+        widthResolution = [0, 2048],
+        heightResolution = [0, 2048],
         duration = [15, 60],
         extension = ["mp4", "mov"],
         maxDuration = 10,
@@ -117,8 +121,10 @@ export const useUpload = (options: Options) => {
         uploadResult.width = fileWidth;
         uploadResult.height = fileHeight;
         const fileDuration = file.duration;
-        const isResolutionValid = fileWidth >= resolution[0] && fileWidth <= resolution[1];
+        const isWidthResolutionValid = fileWidth >= widthResolution[0] && fileWidth <= widthResolution[1];
+        const isHeightResolutionValid = fileHeight >= heightResolution[0] && fileHeight <= heightResolution[1];
         const isDurationValid = fileDuration >= duration[0] && fileDuration <= duration[1];
+
         if (fileSize > size * 1024 * 1024) {
             uni.showToast({
                 title: `视频大小不能超过${size}M`,
@@ -126,9 +132,9 @@ export const useUpload = (options: Options) => {
                 duration: 4000,
             });
             return;
-        } else if (!isResolutionValid) {
+        } else if (!isWidthResolutionValid || !isHeightResolutionValid) {
             uni.showToast({
-                title: `上传视频分辨率不能满足${resolution[0]}-${resolution[1]}`,
+                title: `上传视频分辨率不能满足${widthResolution[0]}-${widthResolution[1]}x${heightResolution[0]}-${heightResolution[1]}`,
                 icon: "none",
                 duration: 4000,
             });
