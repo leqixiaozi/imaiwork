@@ -892,6 +892,8 @@ class PublishLogic extends SvBaseLogic
                         ->where('video_task_id',  $media['id'])
                         ->where('user_id', $account['user_id'])
                         ->where('account', $account['account'])
+                        ->where('account_type', $account['account_type'])
+                        ->where('material_id', $media['media_id'])
                         ->find();
                     if (empty($detail)) {
                         array_push($insertData, [
@@ -1155,7 +1157,7 @@ class PublishLogic extends SvBaseLogic
                 $et = strtotime(date('Y-m-d H:i:s', strtotime("{$startDate} {$tmps[1]}")));
 
                 if ($st < time() || $et < time()) {
-                    $startDate = date('Y-m-d', strtotime("{$startDate} +" . ($i + 1) ." day"));
+                    $startDate = date('Y-m-d', strtotime("{$startDate} +" . ($i + 1) . " day"));
                     $st = strtotime(date('Y-m-d H:i:s', strtotime("{$startDate} {$tmps[0]}")));
                     $et = strtotime(date('Y-m-d H:i:s', strtotime("{$startDate} {$tmps[1]}")));
                 }
