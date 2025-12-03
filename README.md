@@ -3,44 +3,34 @@
 <img src="https://update.imai.work/uploads/images/20251127/20251127184259314505623.png" alt="IMAI.WORK开源系统联系方式" width="90%" />
 
 
-<table width="100%">
-  <!-- 表头作为标题栏，自带灰色背景 -->
+<table>
   <tr>
-    <th width="50%" style="font-size: 16px; text-align: center;">
-      🔥 Gitee 2025 年度投票
-    </th>
-    <th width="50%" style="font-size: 16px; text-align: center;">
-      🤖 免费 AI 定制服务
-    </th>
-  </tr>
-  <!-- 内容区域 -->
-  <tr>
-    <td align="center" style="padding: 20px;">
-      <br>
-      <div style="font-size: 40px;">🗳️</div>
-      <br>
-      <p>正在参与年度评选！<br>投出宝贵一票，<strong>截图可领 PPT 源文件</strong></p>
-      <br>
+    <td width="50%" align="center">
       <a href="你的投票链接">
-        <b>[ 点击立即投票 &rarr; ]</b>
+        <img src="https://gitee.com/activity/2025opensource?ident=IBYOKG" height="40">
       </a>
       <br><br>
+      <strong>投出你宝贵的一票</strong><br>
+      <span style="font-size: 12px; color: #666;">凭投票截图可领取项目 PPT 源文件</span>
+      <br><br>
+      <a href="你的投票链接">
+         <img src="https://img.shields.io/badge/立即投票-点击跳转-FF416C?style=flat-square">
+      </a>
     </td>
-    <td align="center" style="padding: 20px;">
-      <br>
-      <div style="font-size: 40px;">💡</div>
-      <br>
-      <p>欢迎提出宝贵需求<br>团队提供 <strong>免费 AI 定制服务</strong></p>
-      <br>
+    <td width="50%" align="center">
       <a href="你的联系链接">
-        <b>[ 点击联系我们 &rarr; ]</b>
+        <img src="https://img.shields.io/badge/🤖_AI_定制服务-免费提供-3A1C71?style=for-the-badge&logo=openai&logoColor=white" height="40">
       </a>
       <br><br>
+      <strong>欢迎提出宝贵的需求</strong><br>
+      <span style="font-size: 12px; color: #666;">团队提供免费的 AI 定制服务</span>
+      <br><br>
+      <a href="你的联系链接">
+         <img src="https://imai.fan/">
+      </a>
     </td>
   </tr>
 </table>
-
-
 
 # 🤖 IMAI.WORK —— 开源的 AI 数字员工系统
 全渠道自动化获客 · RPA 智能执行 · 多端运营系统
