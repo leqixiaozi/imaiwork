@@ -3,22 +3,35 @@
 <img src="https://update.imai.work/uploads/images/20251127/20251127184259314505623.png" alt="IMAI.WORK开源系统联系方式" width="90%" />
 
 
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="你的投票链接">
+        <img src="https://img.shields.io/badge/🔥_Gitee_2025-年度投票-FF4B2B?style=for-the-badge&logo=gitee&logoColor=white" height="40">
+      </a>
+      <br><br>
+      <strong>投出你宝贵的一票</strong><br>
+      <span style="font-size: 12px; color: #666;">凭投票截图可领取项目 PPT 源文件</span>
+      <br><br>
+      <a href="你的投票链接">
+         <img src="https://img.shields.io/badge/立即投票-点击跳转-FF416C?style=flat-square">
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="你的联系链接">
+        <img src="https://img.shields.io/badge/🤖_AI_定制服务-免费提供-3A1C71?style=for-the-badge&logo=openai&logoColor=white" height="40">
+      </a>
+      <br><br>
+      <strong>欢迎提出宝贵的需求</strong><br>
+      <span style="font-size: 12px; color: #666;">团队提供免费的 AI 定制服务</span>
+      <br><br>
+      <a href="你的联系链接">
+         <img src="https://img.shields.io/badge/联系我们-点击跳转-blueviolet?style=flat-square">
+      </a>
+    </td>
+  </tr>
+</table>
 
-```
-<div style="background: #f8f9fa; border-left: 5px solid #c71d23; padding: 15px 20px; margin: 20px 0; border-radius: 4px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); font-family: sans-serif;">
-    <div style="margin-bottom: 10px;">
-        <strong style="color: #c71d23; font-size: 16px;">🏆 Gitee 2025 年度投票进行中</strong>
-        <span style="color: #666; font-size: 14px; margin-left: 10px;">投出宝贵一票，凭截图可领取项目 PPT 源文件！</span>
-        <a href="你的投票链接" style="color: #c71d23; text-decoration: underline; font-weight: bold; margin-left: 5px;">[去投票]</a>
-    </div>
-    <div style="border-top: 1px dashed #ddd; padding-top: 10px; margin-top: 10px;">
-        <strong style="color: #0056b3; font-size: 16px;">💡 免费 AI 定制服务</strong>
-        <span style="color: #666; font-size: 14px; margin-left: 10px;">欢迎提出宝贵需求，我们团队为你提供免费定制。</span>
-        <a href="你的联系方式链接" style="color: #0056b3; text-decoration: underline; font-weight: bold; margin-left: 5px;">[提需求]</a>
-    </div>
-</div>
-
-```
 
 
 # 🤖 IMAI.WORK —— 开源的 AI 数字员工系统
