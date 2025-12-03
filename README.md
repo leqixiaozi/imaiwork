@@ -2,13 +2,11 @@
 
 <img src="https://update.imai.work/uploads/images/20251127/20251127184259314505623.png" alt="IMAI.WORK开源系统联系方式" width="90%" />
 
-
 <table>
   <tr>
     <td width="50%" align="center">
       <a href="https://gitee.com/activity/2025opensource?ident=IBYOKG">
-       <img src="https://img.shields.io/badge/🔥_Gitee_2025-年度投票-FF4B2B?style=for-the-badge&logo=gitee&logoColor=white" height="40">
-        
+        <img src="https://img.shields.io/badge/🔥_Gitee_2025-年度投票-FF4B2B?style=for-the-badge&logo=gitee&logoColor=white" height="40">
       </a>
       <br><br>
       <strong>投出你宝贵的一票</strong><br>
@@ -27,12 +25,12 @@
       <span style="font-size: 12px; color: #666;">团队提供免费的 AI 定制服务</span>
       <br><br>
       <a href="https://imai.fan/">
- <img src="https://img.shields.io/badge/联系我们-点击跳转-blueviolet?style=flat-square">
-       
+         <img src="https://img.shields.io/badge/联系我们-点击跳转-blueviolet?style=flat-square">
       </a>
     </td>
   </tr>
 </table>
+
 
 # 🤖 IMAI.WORK —— 开源的 AI 数字员工系统
 全渠道自动化获客 · RPA 智能执行 · 多端运营系统
