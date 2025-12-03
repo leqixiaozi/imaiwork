@@ -3,31 +3,39 @@
 <img src="https://update.imai.work/uploads/images/20251127/20251127184259314505623.png" alt="IMAI.WORK开源系统联系方式" width="90%" />
 
 
-<table>
+<table width="100%">
+  <!-- 表头作为标题栏，自带灰色背景 -->
   <tr>
-    <td width="50%" align="center">
+    <th width="50%" style="font-size: 16px; text-align: center;">
+      🔥 Gitee 2025 年度投票
+    </th>
+    <th width="50%" style="font-size: 16px; text-align: center;">
+      🤖 免费 AI 定制服务
+    </th>
+  </tr>
+  <!-- 内容区域 -->
+  <tr>
+    <td align="center" style="padding: 20px;">
+      <br>
+      <div style="font-size: 40px;">🗳️</div>
+      <br>
+      <p>正在参与年度评选！<br>投出宝贵一票，<strong>截图可领 PPT 源文件</strong></p>
+      <br>
       <a href="你的投票链接">
-        <img src="https://img.shields.io/badge/🔥_Gitee_2025-年度投票-FF4B2B?style=for-the-badge&logo=gitee&logoColor=white" height="40">
+        <b>[ 点击立即投票 &rarr; ]</b>
       </a>
       <br><br>
-      <strong>投出你宝贵的一票</strong><br>
-      <span style="font-size: 12px; color: #666;">凭投票截图可领取项目 PPT 源文件</span>
-      <br><br>
-      <a href="你的投票链接">
-         <img src="https://img.shields.io/badge/立即投票-点击跳转-FF416C?style=flat-square">
-      </a>
     </td>
-    <td width="50%" align="center">
+    <td align="center" style="padding: 20px;">
+      <br>
+      <div style="font-size: 40px;">💡</div>
+      <br>
+      <p>欢迎提出宝贵需求<br>团队提供 <strong>免费 AI 定制服务</strong></p>
+      <br>
       <a href="你的联系链接">
-        <img src="https://img.shields.io/badge/🤖_AI_定制服务-免费提供-3A1C71?style=for-the-badge&logo=openai&logoColor=white" height="40">
+        <b>[ 点击联系我们 &rarr; ]</b>
       </a>
       <br><br>
-      <strong>欢迎提出宝贵的需求</strong><br>
-      <span style="font-size: 12px; color: #666;">团队提供免费的 AI 定制服务</span>
-      <br><br>
-      <a href="你的联系链接">
-         <img src="https://img.shields.io/badge/联系我们-点击跳转-blueviolet?style=flat-square">
-      </a>
     </td>
   </tr>
 </table>
