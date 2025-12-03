@@ -3,6 +3,42 @@
 <img src="https://update.imai.work/uploads/images/20251127/20251127184259314505623.png" alt="IMAI.WORK开源系统联系方式" width="90%" />
 
 
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; max-width: 800px; margin: 20px auto; display: flex; gap: 15px; flex-wrap: wrap; justify-content: center;">
+    
+    <!-- 左侧：投票卡片 -->
+    <a href="YOUR_VOTE_LINK_HERE" target="_blank" style="text-decoration: none; flex: 1; min-width: 300px;">
+        <div style="background: linear-gradient(135deg, #FF4B2B 0%, #FF416C 100%); border-radius: 12px; padding: 20px; color: white; box-shadow: 0 4px 15px rgba(255, 75, 43, 0.3); transition: transform 0.2s; height: 100%; box-sizing: border-box;">
+            <div style="display: flex; align-items: center; margin-bottom: 10px;">
+                <span style="font-size: 24px; margin-right: 10px;">🔥</span>
+                <h3 style="margin: 0; font-size: 18px; font-weight: bold; color: white;">Gitee 2025 年度投票</h3>
+            </div>
+            <p style="margin: 0 0 15px 0; font-size: 14px; opacity: 0.9; line-height: 1.5;">
+                正在参与年度评选！投出你宝贵的一票，<strong>凭投票截图可领取项目 PPT 源文件</strong>。
+            </p>
+            <div style="background: rgba(255,255,255,0.2); border-radius: 20px; padding: 6px 15px; display: inline-block; font-size: 13px; font-weight: bold;">
+                立即投票 &rarr;
+            </div>
+        </div>
+    </a>
+
+    <!-- 右侧：AI服务卡片 -->
+    <a href="YOUR_CONTACT_LINK_HERE" target="_blank" style="text-decoration: none; flex: 1; min-width: 300px;">
+        <div style="background: linear-gradient(135deg, #3A1C71 0%, #D76D77 50%, #FFAF7B 100%); border-radius: 12px; padding: 20px; color: white; box-shadow: 0 4px 15px rgba(58, 28, 113, 0.3); transition: transform 0.2s; height: 100%; box-sizing: border-box;">
+            <div style="display: flex; align-items: center; margin-bottom: 10px;">
+                <span style="font-size: 24px; margin-right: 10px;">🤖</span>
+                <h3 style="margin: 0; font-size: 18px; font-weight: bold; color: white;">免费 AI 定制服务</h3>
+            </div>
+            <p style="margin: 0 0 15px 0; font-size: 14px; opacity: 0.9; line-height: 1.5;">
+                欢迎各位提出宝贵的需求，我们团队提供<strong>免费的 AI 定制服务</strong>，助力你的创意落地。
+            </p>
+            <div style="background: rgba(255,255,255,0.2); border-radius: 20px; padding: 6px 15px; display: inline-block; font-size: 13px; font-weight: bold;">
+                联系我们 &rarr;
+            </div>
+        </div>
+    </a>
+
+</div>
+
 # 🤖 IMAI.WORK —— 开源的 AI 数字员工系统
 全渠道自动化获客 · RPA 智能执行 · 多端运营系统
 
