@@ -6,27 +6,29 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="你的投票链接">
-        <img src="https://gitee.com/activity/2025opensource?ident=IBYOKG" height="40">
+      <a href="https://gitee.com/activity/2025opensource?ident=IBYOKG">
+       <img src="https://img.shields.io/badge/🔥_Gitee_2025-年度投票-FF4B2B?style=for-the-badge&logo=gitee&logoColor=white" height="40">
+        
       </a>
       <br><br>
       <strong>投出你宝贵的一票</strong><br>
       <span style="font-size: 12px; color: #666;">凭投票截图可领取项目 PPT 源文件</span>
       <br><br>
-      <a href="你的投票链接">
+      <a href="https://gitee.com/activity/2025opensource?ident=IBYOKG">
          <img src="https://img.shields.io/badge/立即投票-点击跳转-FF416C?style=flat-square">
       </a>
     </td>
     <td width="50%" align="center">
-      <a href="你的联系链接">
+      <a href="https://imai.fan/">
         <img src="https://img.shields.io/badge/🤖_AI_定制服务-免费提供-3A1C71?style=for-the-badge&logo=openai&logoColor=white" height="40">
       </a>
       <br><br>
       <strong>欢迎提出宝贵的需求</strong><br>
       <span style="font-size: 12px; color: #666;">团队提供免费的 AI 定制服务</span>
       <br><br>
-      <a href="你的联系链接">
-         <img src="https://imai.fan/">
+      <a href="https://imai.fan/">
+ <img src="https://img.shields.io/badge/联系我们-点击跳转-blueviolet?style=flat-square">
+       
       </a>
     </td>
   </tr>
