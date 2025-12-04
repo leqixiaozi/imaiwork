@@ -2,6 +2,8 @@
 
 <img src="https://update.imai.work/uploads/images/20251127/20251127184259314505623.png" alt="IMAI.WORK开源系统联系方式" width="90%" />
 
+
+---
 <table>
   <tr>
     <td width="50%" align="center">
@@ -30,6 +32,8 @@
     </td>
   </tr>
 </table>
+---
+
 
 
 # 🤖 IMAI.WORK —— 开源的 AI 数字员工系统
