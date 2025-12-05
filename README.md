@@ -2,6 +2,8 @@
 
 <img src="https://update.imai.work/uploads/images/20251127/20251127184259314505623.png" alt="IMAI.WORK开源系统联系方式" width="90%" />
 
+<p align="center"> <a href="https://imai.work" target="_blank"><img src="./assets/banner.png" width="100%" alt="IMAI.WORK Logo" /></a> </p> <p align="center"> <a href="https://demo.imai.work" target="_blank">在线演示</a>｜ <a href="https://imai.work">官方网站</a>｜ <a href="./README.md">English</a> </p> <p align="center"> <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node.js-18.x-339933" alt="Node.js" /></a> <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-5.x-3178c6" alt="TypeScript" /></a> <a href="https://nestjs.com/"><img src="https://img.shields.io/badge/NestJS-10.x-ea2845" alt="NestJS" /></a> <a href="https://reactjs.org/"><img src="https://img.shields.io/badge/React-18.x-61dafb" alt="React" /></a> <a href="https://www.mongodb.com/"><img src="https://img.shields.io/badge/MongoDB-6.x-47a248" alt="MongoDB" /></a> <a href="https://redis.io/"><img src="https://img.shields.io/badge/Redis-7.x-dc382d" alt="Redis" /></a> </p>
+
 
 ---
 <table>
