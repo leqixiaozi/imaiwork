@@ -2,7 +2,6 @@
   <a href="https://imai.work" target="_blank"><img src="https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/e3878c24-77be-4db1-8046-14cf7e7a0f42.png" width="100%" alt="IMAI.WORK Logo" /></a>
 </p>
 
-<img src="https://update.imai.work/uploads/images/20251127/20251127184259314505623.png" alt="IMAI.WORK开源系统联系方式" width="90%" />
 
 
 
@@ -250,8 +249,10 @@ https://yijianshi.feishu.cn/wiki/K4VdwEtb7ikiOnkmv2ScIX67nGf?from=from_copylink
 如果您觉得项目有价值，欢迎给我们 Star ⭐ ，给与Star后凭截图获取项目所有宣传PPT源文件、PSD、sketch源文件:
 
 <p align="center">
-  <img src="https://update.imai.work/uploads/images/20251205/202512051347209ad369588.png" width="600" alt="打赏码">
+  <img src="https://update.imai.work/uploads/images/20251127/20251127184259314505623.png" width="600" alt="打赏码">
 </p>
+
+
 
 ## 联系我们
 
