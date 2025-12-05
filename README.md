@@ -1,25 +1,4 @@
 
----
-
-<table>
-  <tr>
-    <td width="100%" align="center">
-      <a href="https://gitee.com/activity/2025opensource?ident=IBYOKG">
-        <img src="https://img.shields.io/badge/🔥_Gitee_2025-年度投票-FF4B2B?style=for-the-badge&logo=gitee&logoColor=white" height="40">
-      </a>
-      <br><br>
-      <strong>投出你宝贵的一票</strong><br>
-      <span style="font-size: 12px; color: #666;">凭投票截图可领取项目 PPT 源文件</span>
-      <br><br>
-      <a href="https://gitee.com/activity/2025opensource?ident=IBYOKG">
-         <img src="https://img.shields.io/badge/立即投票-点击跳转-FF416C?style=flat-square">
-      </a>
-    </td>
-
-</table>
-
----
-
 
 
 
