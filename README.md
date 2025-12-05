@@ -33,403 +33,228 @@
     </td>
   </tr>
 </table>
----
 
 
 
-# 🤖 IMAI.WORK —— 开源的 AI 数字员工系统
-全渠道自动化获客 · RPA 智能执行 · 多端运营系统
 
-一套可私有化部署、可 OEM、可扩展的全渠道智能获客系统。
-支持多平台自动化、AIGC 内容生成、工作流编排、智能客服、知识库、矩阵管理等核心能力。
 
 <p align="center">
-  <img src="https://img.shields.io/badge/php-%3E%3D7.4-brightgreen" />
-  <img src="https://img.shields.io/badge/swoole-%3E%3D4.5-brightgreen" />
-  <img src="https://img.shields.io/badge/license-GPL--3.0-orange" />
+  <a href="https://imai.work" target="_blank"><img src="https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/e3878c24-77be-4db1-8046-14cf7e7a0f42.png" width="100%" alt="IMAI.WORK Logo" /></a>
 </p>
 
 <p align="center">
-  <a href="#文档">文档</a> |
-  <a href="#安装教程">安装</a> |
-  <a href="#部分图片演示">截图</a> |
-  <a href="#核心技术">架构</a> |
-  <a href="#数据库字典">数据库字典</a> |
-  <a href="#api文档">API 文档</a> |
-  <a href="#快速开始">快速开始</a>
+<a href="https://yijianshi.feishu.cn/space/preview/docx/WN4Fd4Yk3o6WEKxGKAWcvlVtnlf" target="_blank">在线演示</a>｜
+<a href="https://imai.work">官方网站</a>｜
+<a href="./README-EN.md">English</a>
 </p>
- 
 
----
+<p align="center">
+  <a href="https://vuejs.org/"><img src="https://img.shields.io/badge/Vue.js-3.x-4FC08D" alt="Vue.js" /></a>
+  <a href="https://uniapp.dcloud.net.cn/"><img src="https://img.shields.io/badge/UniApp-3.x-2B9939" alt="UniApp" /></a>
+  <a href="https://www.php.net/"><img src="https://img.shields.io/badge/PHP-8.0-777BB4" alt="PHP" /></a>
+  <a href="https://www.mysql.com/"><img src="https://img.shields.io/badge/MySQL-5.7-4479A1" alt="MySQL" /></a>
+  <a href="https://www.mongodb.com/"><img src="https://img.shields.io/badge/MongoDB-5.x-47A248" alt="MongoDB" /></a>
+  <a href="https://redis.io/"><img src="https://img.shields.io/badge/Redis-6.x-DC382D" alt="Redis" /></a>
+  <a href="https://www.java.com/"><img src="https://img.shields.io/badge/Java-17.x-007396" alt="Java" /></a>
+  <a href="https://www.uipath.com/"><img src="https://img.shields.io/badge/RPA-2023-fa4616" alt="RPA" /></a>
+</p>
 
-## 项目简介
-
-IMAIWORK 是专为企业、服务商、代理商、矩阵团队打造的智能数字员工系统。
-
-核心定位：**全渠道自动化获客系统**  
-特色能力包含：自动私信获客、评论截流、粉丝获客、自动养号、RPA 自动执行、AIGC 生成、矩阵账号运营等。
-
-![系统能力](ReadMepicture/97b0ebab-2912-48d3-b5ad-fc73786bad46.png)
-
----
-
-## 🚀 核心能力矩阵
-
-![核心能力](ReadMepicture/b54718d0-2f09-44e7-95f9-0c130eb29cdd.png)
-
-IMAIWORK 不是一个工具，而是一套可持续扩展的 **企业级智能增长引擎**。  
-围绕“获客自动化、内容自动化、运营自动化”三大业务场景构建六大能力域：
-
----
-
-### 🔵 1. 全渠道智能获客（主力能力 · 全系统核心）
-贯穿公域到私域的自动化增长体系：
-
-- **多平台智能私信**（抖音 / 小红书 / 快手 / 视频号）
-- **评论区智能截流与回复自动化**
-- **粉丝触达与互动自动化**
-- **直播、访客、搜索用户全场景监控与获客**
-- **智能过滤（关键词/风控/IP 段）与行为随机化**
-
-> 自动化从“触达 → 激发 → 转化”全链路，持续构建获客飞轮。
-
----
-
-### 🟣 2. RPA 智能执行引擎
-高可控、可扩展的自动化执行体系：
-
-- Android / PC 多端设备控制  
-- 可视化脚本与 OTA 热更新  
-- 多任务调度与并发执行  
-- 自定义动作节点与高级流程编排  
-
-> 让系统真正能够在现实设备上执行任务，而不是停留在云端指令层面。
-
----
-
-### 🟠 3. AIGC 创作与生成中心
-面向营销场景增强的内容生成能力：
-
-- AI 文案生成（广告、脚本、营销话术）
-- 图像生成（海报、产品图、模特换衣、图生图）
-- 视频生成（多分镜混剪 / 数字人 / 自动口播）
-- 品牌可控模型与站长价格体系
-
-> 内容产能翻 10 倍，为获客自动化提供持续弹药。
-
----
-
-### 🟡 4. 运营自动化与矩阵管理
-规模化运营的不二之选：
-
-- 批量账号管理  
-- 统一内容发布（视频/图文）  
-- 自动养号任务系统  
-- 评论/点赞自动化矩阵  
-- 内容库 + 任务模板体系  
-
-> 帮助用户从“做号”进入“做矩阵”。
-
----
-
-### 🟢 5. 知识库与智能客服中台
-企业知识的统一抽象与应用入口：
-
-- M3E 本地向量化  
-- FAQ、产品手册自学习  
-- 通用问答、客服问答、售前问答场景化配置  
-- 多端接入（网页聊天 / 个微 / 业务插件）  
-- 置信度兜底、拒答逻辑、角色提示词全可控  
-
-> 知识沉淀即服务能力。
-
----
-
-### 🟤 6. 工作流自动化引擎
-跨平台自动化编排的中枢系统：
-
-- 节点式工作流（AI、RPA、API、内容生成）
-- 定时器、事件触发、Webhook  
-- 多平台任务串联  
-- 营销场景常用模板  
-
-> 打通“策略 → 执行 → 内容 → 回流”的完整闭环。
-
----
-
-### ⚫ 7. OEM 商业化体系（站长/代理专属）
-让合作伙伴具备完整商业能力：
-
-- 品牌全可配：LOGO、域名、UI  
-- 价格体系：算力包、功能计费、阶梯模型  
-- 子站点 / 代理层级系统  
-- 多端可裁剪能力  
-
-> 让系统不仅能用，更能卖。
-
----
-
-## 🔑 核心功能
-
-### 所有功能后续免费更新
-
-# 核心功能总览
-
-| 模块 | 功能 | 详情 | 状态 |
-|------|------|------|------|
-| AI个微 | 自动打标签 | 根据聊天内容自动分析生成标签 | ✅ 已上线 |
-|  | 自动通过好友请求 | 根据聊天关键词、主题或情感自动处理好友请求 | ✅ 已上线 |
-|  | 智能群聊 | 群聊中智能接收并处理@消息，自动生成合适回复 | ✅ 已上线 |
-|  | 自动打招呼 | 好友请求后自动发送预设信息 | ✅ 已上线 |
-|  | 自动加好友 | 自动批量添加好友 | ✅ 已上线 |
-|  | 智能SOP | 客户生命周期不同阶段自动触发营销内容 | ✅ 已上线 |
-|  | 智能朋友圈 | 自动点赞评论朋友圈动态 | ✅ 已上线 |
-|  | 素材库 | 综合管理图片、文字、视频、链接及小程序资源 | ✅ 已上线 |
-|  | 好友智能聊天 | AI自动与好友聊天 | ✅ 已上线 |
-|  | 多微信号管理 | 一站式管理多个微信账号，实现消息同步与数据汇总 | ✅ 已上线 |
-|  | 关键词回复 | 预设关键词触发自动回复，支持图文、链接等 | ✅ 已上线 |
-| 视频号AI自动获客 | 创建爬取任务配置 | 网页端创建爬取任务，支持关键词、执行次数、设备、时间、私信策略等 | ✅ 已上线 |
-|  | 自动爬取内容 | RPA控制手机自动刷视频、提取主页微信/手机号 | ✅ 已上线 |
-|  | 自动私信引导 | 未识别联系方式时自动引导用户发送微信号 | ✅ 已上线 |
-|  | 自动添加微信 | 用户回复微信号后主动添加好友 | ✅ 已上线 |
-|  | 任务状态管理 | 支持任务流转、暂停、恢复、终止 | ✅ 已上线 |
-|  | 执行日志与记录查看 | 查看关键词进度、联系方式、私聊情况、加微信成功率 | ✅ 已上线 |
-|  | 视频内容自动发布 | 批量矩阵任务定时发布视频/图文 | ✅ 已上线 |
-| 小红书AI自动获客 | 自动回复私信 | AI自动回复私信信息 | ✅ 已上线 |
-|  | 自动发布内容 | AI自动按设定日期批量发送内容 | ✅ 已上线 |
-|  | AI生成内容 | 自动生成营销数字人视频内容 | ✅ 已上线 |
-|  | 视频/图文内容发布 | 可选择发布视频及图文内容 | ✅ 已上线 |
-| AI会议纪要 | 实时记录 | 支持对会议进行在线记录 | ✅ 已上线 |
-|  | 音视频文件记录 | 能够将实时音频流或音视频文件中的语音转写成文字 | ✅ 已上线 |
-|  | ASR | 能够将对话中的人进行区分 | ✅ 已上线 |
-|  | 翻译 | 支持音视频文件语音的中、英、日、韩语间双向互译 | ✅ 已上线 |
-| 大模型能力 | 全文摘要 | 对完整音视频内容进行总结 | ✅ 已上线 |
-|  | 发言总结 | 对不同发言人的内容进行总结 | ✅ 已上线 |
-|  | 问答回顾 | 提炼显性提问和回答内容 | ✅ 已上线 |
-|  | 思维导图 | 根据内容生成绘制思维导图所需数据结构 | ✅ 已上线 |
-|  | 关键词 | 提取对话关键词 | ✅ 已上线 |
-|  | 待办事项 | 提取对话中的待办事项 | ✅ 已上线 |
-| AI数字人 | 形象克隆 | 上传人物视频进行复制 | ✅ 已上线 |
-|  | 音色克隆 | 克隆音频声音生成一致音色语音 | ✅ 已上线 |
-|  | 音频合成 | 基于音色和文案生成新音频 | ✅ 已上线 |
-|  | 视频合成 | 生成人物口型与音频匹配的视频 | ✅ 已上线 |
-|  | AI生成文案 | AI自动生成文案 | ✅ 已上线 |
-|  | AI智能剪辑 | 自动添加字幕、背景音乐、字幕特效 | ✅ 已上线 |
-|  | AI智能混剪 | 批量剪辑素材并产出视频 | ✅ 已上线 |
-| AI美工 | 文生图 | 输入文字生成图像 | ✅ 已上线 |
-|  | 图生图 | 基于图像生成相似风格图 | ✅ 已上线 |
-|  | 商品海报图 | 为主体商品生成背景图，适用于电商场景 | ✅ 已上线 |
-|  | 模特换衣 | 上传服装图+全身人像生成试衣效果 | ✅ 已上线 |
-|  | 图生视频 | 上传图片生成短视频 | ✅ 已上线 |
-|  | 通道新增 | 文生图/图生文新增模型通道 | ✅ 已上线 |
-| AI工作台聊天 | 模型选择 | 支持多种主流AI模型，可自由切换 | ✅ 已上线 |
-|  | 智能体调用 | 输入“@智能体名称”调用角色/专业助手 | ✅ 已上线 |
-|  | 参数调节 | 可设置回复长度、创造性程度等 | ✅ 已上线 |
-|  | 文件理解 | 上传文档PDF/Word/Excel/图片，AI读取分析 | ✅ 已上线 |
-|  | 联网搜索 | 开启联网模式实时检索互联网数据 | ✅ 已上线 |
-| AI陪练 | 场景对练 | 模拟真实场景互动 | ✅ 已上线 |
-|  | 练习报告 | 自动生成分析和话术建议 | ✅ 已上线 |
-|  | 自定义场景 | 自主设定练习场景参数 | ✅ 已上线 |
-| AI人事 | 岗位管理 | 自动生成JD与AI面试官 | ✅ 已上线 |
-|  | RPA自动招聘 | 流程自动化筛选邀约 | ✅ 已上线 |
-|  | AI面试 | 模拟真人面试官 | ✅ 已上线 |
-|  | 面试报告 | 自动生成可视化评估 | ✅ 已上线 |
-|  | 面试记录 | 存档文字/音频 | ✅ 已上线 |
-|  | 数据导出 | 导出候选人数据Excel | ✅ 已上线 |
-| AI思维导图 | 自动生成 | 根据主题或文档自动生成结构化思维导图 | ✅ 已上线 |
-| RAG知识库 | 知识库管理 | 上传/分类/管理知识 | ✅ 已上线 |
-|  | 知识训练 | 提升AI精准回答能力 | ✅ 已上线 |
-|  | 智能切片 | 拆解知识文件并提取关键信息 | ✅ 已上线 |
-|  | 会议纪要分析训练 | 优化AI目标回复能力 | ✅ 已上线 |
-|  | 陪练记录训练 | 改进AI回复能力 | ✅ 已上线 |
-| 向量知识库 | 知识库管理 | 新建/删除/编辑知识库，支持标签分类 | ✅ 已上线 |
-|  | 文档切片新增 | 上传文档自动生成向量切片 | ✅ 已上线 |
-|  | 文档切片编辑 | 修改、合并、拆分、删除片段 | ✅ 已上线 |
-|  | 向量检索设置 | 设置召回条数、相似度阈值等 | ✅ 已上线 |
-|  | 多知识库挂载 | 一个AI中挂载多个知识库 | ✅ 已上线 |
-|  | 实时召回日志 | 记录调用请求、得分及知识片段 | ✅ 已上线 |
-| OEM | 品牌授权 | 自定义Logo/站点域名 | ✅ 已上线 |
-| AI智能体 | 模型设置 | 生成多样性、上下文、最大长度、防泄露 | ✅ 已上线 |
-|  | 模型选择 | 可选OpenAI、Deepseek、Gemini | ✅ 已上线 |
-|  | 关联Coze工作流 | 协同内容输出 | ✅ 已上线 |
-|  | 固定话术 | 自动固定输出话术 | ✅ 已上线 |
-|  | 文件解析 | AI读取分析PDF/Word/Excel/图片 | ✅ 已上线 |
-|  | 网页发布 | 分享AI智能体给用户使用 | ✅ 已上线 |
-|  | JS潜入 | 分享AI智能体给用户使用 | ✅ 已上线 |
-|  | 微信公众号发布 | 发布给外部用户 | ✅ 已上线 |
-|  | 朋友圈海报发布 | 以二维码海报形式发布 | ✅ 已上线 |
-|  | API调用 | 提供API供外部调用 | ✅ 已上线 |
-|  | Coze智能体自主接入 | 站长可自行接入使用 | ✅ 已上线 |
-|  | Coze工作流自主接入 | 站长可自行接入使用 | ✅ 已上线 |
-| AI无人直播 | 实景直播 | 支持真实场景直播 | ✅ 已上线 |
-|  | 直播贴片 | 插入贴片内容 | ✅ 已上线 |
-|  | 录播 | 支持直播内容录制 | ✅ 已上线 |
-|  | 绿幕直播 | 支持绿幕抠图与背景替换 | ✅ 已上线 |
-|  | AI智能创作 | 自动生成文案、口播稿、商品介绍 | ✅ 已上线 |
-|  | 多平台同步直播 | 支持抖音、小红书、快手、美团、视频号、淘宝等 | ✅ 已上线 |
-|  | 电商功能支持 | 团购、挂小黄车、小雪花、小风车等组件 | ✅ 已上线 |
-|  | 自动商品讲解 | 自动生成商品语音/文字讲解 | ✅ 已上线 |
-|  | 自动商品弹窗 | 商品信息自动弹窗 | ✅ 已上线 |
-|  | 智能问答回复 | 自动识别并回复直播间问题 | ✅ 已上线 |
-|  | 无需关键词设定 | 系统自动识别语义回复 | ✅ 已上线 |
-|  | 智能语音控场 | AI语音控制直播流程 | ✅ 已上线 |
-|  | 文字控场 | AI文字提示控制直播流程 | ✅ 已上线 |
-|  | 主播智能欢迎 | 自动触发欢迎语 | ✅ 已上线 |
-|  | 点名互动 | 自动识别观众互动并点名 | ✅ 已上线 |
-|  | 冷场播报 | 冷场时自动播报提醒 | ✅ 已上线 |
-|  | 整点报时 | 自动整点语音报时 | ✅ 已上线 |
-|  | 直播间情况播报 | 自动播报直播间数据 | ✅ 已上线 |
-|  | 合规稳定防限流 | 系统稳定运行，支持平台合规控制 | ✅ 已上线 |
-|  | 文案润色 | 自动优化润色话术内容 | ✅ 已上线 |
-|  | 集群账号管理 | 主号录制、子号数据共享 | ✅ 已上线 |
-|  | 直播记录与复盘 | 自动记录直播内容，支持复盘查看 | ✅ 已上线 |
-|  | 实时数据监控 | 实时展示直播数据 | ✅ 已上线 |
-
----
-
-## 🧠 核心技术栈
-
-| 模块分类       | 技术/框架                                      | 说明与应用场景 |
-|----------------|-----------------------------------------------|----------------|
-| **前端**       | Vue3、Vuex、Vite、Element-Plus               | Web端交互界面、仪表盘、表单、动态列表 |
-| **后端**       | PHP 7.4+、Swoole、Laravel/Lumen、MySQL、Redis | 高性能API服务、任务调度、缓存处理、数据库管理 |
-| **RPA & 移动端** | Auto.js、ADB、Selenium                        | 控制手机/浏览器自动化操作，实现多平台获客与内容发布 |
-| **AI模型 & 服务** | OpenAI GPT-4/3.5、Gemini、DeepSeek          | 智能问答、文案生成、视频口播、聊天助手 |
-| **音视频处理** | FFmpeg、WebRTC、OpenCV                        | 视频剪辑、音视频合成、直播、绿幕处理 |
-| **知识库 & 向量检索** | Milvus、FAISS、MongoDB                        | 文档切片、向量存储、RAG知识检索、个性化问答 |
-| **消息/任务队列** | RabbitMQ、Kafka                                | 异步任务调度、消息队列、直播与自动化任务管理 |
-| **部署 & 运维** | Docker、Nginx、Linux、Git/Gitee CI/CD         | 高可用部署、版本管理、自动化运维 |
-| **多端能力**   | 微信SDK、抖音/小红书/视频号开放API            | 多渠道获客与内容发布、矩阵任务管理 |
-
----
-
-<h3>🛠 环境部署</h3>
-<a href="https://yijianshi.feishu.cn/wiki/ZdQ4wNkuwi15BdkgiFzcixOsn5e?from=from_copylink">
-  <img src="https://img.shields.io/badge/准备工作-点击进入-blue?style=for-the-badge" />
-</a>
-
----
+IMAI.WORK 是一款专为 B2B 企业设计的全自动 AI 获客开源系统。通过 AI 驱动的手机自动化技术，彻底革新传统获客模式，实现"手机还在干活，电脑还在干活，但人不见了"的全自动获客体验。
 
 
-<h3>📦 安装教程</h3>
-<a href="https://yijianshi.feishu.cn/wiki/Zr5Awuyv0iy13nkjDngcq2C9nDb?from=from_copylink">
-  <img src="https://img.shields.io/badge/系统安装教程-点击进入-green?style=for-the-badge" />
-</a>
-<a href="https://yijianshi.feishu.cn/wiki/MJ2hw5V9Kiu3MAkNB5ncPml6ni0?from=from_copylink">
-  <img src="https://img.shields.io/badge/系统打包教程-点击进入-orange?style=for-the-badge" />
-</a>
-<a href="https://yijianshi.feishu.cn/wiki/MJ2hw5V9Kiu3MAkNB5ncPml6ni0?from=from_copylink">
-  <img src="https://img.shields.io/badge/依赖安装教程-点击进入-yellow?style=for-the-badge" />
-</a>
 
----
+
+
+## 企业实力
+
+原创公司2017年成立，9年研发，8年互联网SaaS经验，5年AI研发经验，研发人员占比 90% 以上。2022年基于NLP（大语言模型的前身）研发应用《获客兔》在抖音开放平台持续霸榜第三名5个月。
+
+2024年上线《IMAI.WORK V1.0版本》，2025年2月《IMAI.WORK V4.0版本》灰度测试期间，获得240+付费客户内测。预计2025年12月18号《IMAI.WORK》正式版正式发布。
+
+### 权威认证
+
+- ✌️ 研发圈子唯一清华系出身团队
+- ✌️ 国家级科技型创新企业
+- ✌️ 国家计算机软件著作权登记证书
+- 🏆 技术圈gitee最具价值开源项目
+
+### 国家级权威背书
+
+1. 获得江苏盐城市创业大赛第二名
+2. 获得上海芯智加速营第三名
+3. 获得上海国资浦软最具合作价值奖
+4. 某国资控股上市公司在筹备二轮投资
+
+## 核心功能
+
+- **🎯 主动获客引擎**：关键词精准捕获潜在客户联系方式，自动添加好友
+- **📹 被动获客引擎**：自动生成并发布短视频到多平台，吸引精准流量
+- **🔄 截流获客引擎**：竞品评论区私信截流/评论截流，转化竞争对手流量
+
+## IMAI.WORK的核心逻辑
+
+> **手机还在干活，电脑还在干活，但人不见了**
+
+| | **过去的逻辑** | **现在的逻辑** | **我们的逻辑** |
+|---|---|---|---|
+| **工作方式** | 员工使用工具 | AI辅助员工 | AI替代员工 |
+| **工作流程** | 📱工具+👤人 | 📱工具+🤖AI+👤人 | 🤖AI |
+| **工作瓶颈** | 员工在操作<br>效率有上限 | 员工在监督<br>效率提升50% | 无人值守<br>效率提升1000% |
+| **例子** | 人工驾驶<br>人工生产线<br>人工客服 | 辅助驾驶<br>半自动化<br>AI客服助手 | 萝卜快跑（无人驾驶）<br>黑灯工厂（无人工厂）<br>IMAI Work（无人客服）|
+
+## 技术优势
+
+| 传统获客痛点 | IMAI.WORK 解决方案 |
+|------------|-------------------|
+| 获客成本高 | 成本降低 95%，每个微信好友成本低至 2 元 |
+| 人工成本高 | AI 替代人工，节省 90% 人力成本 |
+| 工具难用 | 一句话描述需求，AI 全自动执行 |
+| 效果难保证 | RPA 技术模拟真人操作，永不封号 |
+
+## 快速开始
+
+```bash
+# 克隆仓库
+git clone https://github.com/imai-work/imai-work.git
+
+# 进入项目目录
+cd imai-work
+
+# 复制并修改环境变量配置
+cp .env.example .env
+
+# 参考教程搭建系统
+https://yijianshi.feishu.cn/wiki/K4VdwEtb7ikiOnkmv2ScIX67nGf?from=from_copylink
+
+【复制到浏览器打开】
+```
+
+启动完成后，访问 http://域名 进入系统。
+
+## 系统截图
 
 ## 📌 功能模块截图示例
+### PC主界面
+![AI个微截图](https://update.imai.work/uploads/images/20251205/202512051317304f45a3353.png)  
+![AI个微截图](https://update.imai.work/uploads/images/20251205/20251205131730f3e638090.png)
+![AI个微截图](https://update.imai.work/uploads/images/20251205/20251205131730a62396833.png)
 
 ### 1. AI个微 & 矩阵发布（RPA智能手机）
 自动化微信/多账号管理、好友聊天、SOP营销、朋友圈管理
-![AI个微截图](ReadMepicture/个微首页.png)  
-![AI个微截图](ReadMepicture/个微SOP.png)
-![AI个微截图](ReadMepicture/客户流程管理.png)
-![AI个微截图](ReadMepicture/自动打招呼.png)
-![AI个微截图](ReadMepicture/朋友圈.png)
-![AI个微截图](ReadMepicture/自动标签.png)
-![AI个微截图](ReadMepicture/素材库.png)
-![AI个微截图](ReadMepicture/微信管理.png)
+![AI个微截图](https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/%E4%B8%AA%E5%BE%AE%E9%A6%96%E9%A1%B5.png)  
+![AI个微截图](https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/%E4%B8%AA%E5%BE%AESOP.png)
+![AI个微截图](https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/%E5%AE%A2%E6%88%B7%E6%B5%81%E7%A8%8B%E7%AE%A1%E7%90%86.png)
+![AI个微截图](https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/%E6%9C%8B%E5%8F%8B%E5%9C%88.png)
+![AI个微截图](https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/%E8%87%AA%E5%8A%A8%E6%A0%87%E7%AD%BE.png)
+![AI个微截图](https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/%E5%BE%AE%E4%BF%A1%E7%AE%A1%E7%90%86.png)
 
 ### 2. 视频号 & 小红书 AI 自动获客
 视频号自动爬取、私信引导、批量发布；小红书自动引流与内容发布  
-![截图](ReadMepicture/矩阵账号管理.png)
-![截图](ReadMepicture/视频号获客.png)
-![截图](ReadMepicture/自动加微任务.png)
-![截图](ReadMepicture/自动加微任务2.png)
-![截图](ReadMepicture/自动获客小程序.png)
-![截图](ReadMepicture/线索词生成.png)
-![截图](ReadMepicture/线索词生成1.png)
-![截图](ReadMepicture/任务设置.png)
-![截图](ReadMepicture/获客时间设定.png)
+![截图](https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/%E7%9F%A9%E9%98%B5%E8%B4%A6%E5%8F%B7%E7%AE%A1%E7%90%86.png)
+![截图](https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/%E8%A7%86%E9%A2%91%E5%8F%B7%E8%8E%B7%E5%AE%A2.png)
+![截图](https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/%E8%87%AA%E5%8A%A8%E8%8E%B7%E5%AE%A2%E5%B0%8F%E7%A8%8B%E5%BA%8F.png)
+![截图](https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/%E7%BA%BF%E7%B4%A2%E8%AF%8D%E7%94%9F%E6%88%90.png)
+![截图](https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/%E4%BB%BB%E5%8A%A1%E8%AE%BE%E7%BD%AE.png)
+![截图](https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/%E8%8E%B7%E5%AE%A2%E6%97%B6%E9%97%B4%E8%AE%BE%E5%AE%9A.png)
 
 ### 3. AI会议纪要
 实时会议记录、音视频转写、多语言翻译、摘要与思维导图生成  
-![会议纪要截图](ReadMepicture/会议纪要.png)  
-![会议纪要截图](ReadMepicture/会议转写内容.png)  
+![会议纪要截图](https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/%E4%BC%9A%E8%AE%AE%E7%BA%AA%E8%A6%81.png)  
+![会议纪要截图](https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/%E4%BC%9A%E8%AE%AE%E8%BD%AC%E5%86%99%E5%86%85%E5%AE%B9.png)  
 
 ### 4. AI数字人及视频创作
 数字人形象克隆、音色克隆、视频合成、智能剪辑与混剪  
-![AI数字人截图](ReadMepicture/数字人.png)  
-![AI数字人截图](ReadMepicture/数字人形象.png)
-![AI数字人截图](ReadMepicture/数字人视频生成.png)
-![AI数字人截图](ReadMepicture/音色管瘤.png) 
-![AI数字人截图](ReadMepicture/创作记录.png) 
-![AI数字人截图](ReadMepicture/小程序数字人.png) 
-![AI数字人截图](ReadMepicture/数字人视频生成.png) 
-![AI数字人截图](ReadMepicture/混剪视频.png) 
+![AI数字人截图](https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/%E6%95%B0%E5%AD%97%E4%BA%BA.png)  
+![AI数字人截图](https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/%E6%95%B0%E5%AD%97%E4%BA%BA%E5%BD%A2%E8%B1%A1.png)
+![AI数字人截图](https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/%E6%95%B0%E5%AD%97%E4%BA%BA%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90.png)
+![AI数字人截图](https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/%E9%9F%B3%E8%89%B2%E7%AE%A1%E7%98%A4.png) 
+![AI数字人截图](https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/%E5%88%9B%E4%BD%9C%E8%AE%B0%E5%BD%95.png) 
+![AI数字人截图](https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/%E5%B0%8F%E7%A8%8B%E5%BA%8F%E6%95%B0%E5%AD%97%E4%BA%BA.png) 
+
 
 ### 5. AI美工
 文生图/图生图、商品海报生成、模特换衣、图生视频  
-![AI美工截图](ReadMepicture/Ai生图.png)  
-![AI美工截图](ReadMepicture/图生图.png)  
-![AI美工截图](ReadMepicture/商品图.png)
-![AI美工截图](ReadMepicture/AI换衣.png)
-![AI美工截图](ReadMepicture/海报图.png)
-![AI美工截图](ReadMepicture/视频生成.png)
+![AI美工截图](https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/Ai%E7%94%9F%E5%9B%BE.png)  
+![AI美工截图](https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/%E5%9B%BE%E7%94%9F%E5%9B%BE.png)  
+
 
 ### 6. AI工作台聊天
 多模型切换、智能体调用、文件理解、联网搜索  
-![AI聊天截图](ReadMepicture/通用聊天.png)    
+![AI聊天截图](https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/%E9%80%9A%E7%94%A8%E8%81%8A%E5%A4%A9.png)    
 
 ### 7. AI陪练
 场景模拟、练习报告、自定义场景训练  
-![AI陪练截图](ReadMepicture/智能陪练.png)  
-![AI陪练截图](ReadMepicture/陪练BP.png)
-![AI陪练截图](ReadMepicture/对话陪练.png)
-![AI陪练截图](ReadMepicture/陪练记录.png)  
+![AI陪练截图](https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/%E6%99%BA%E8%83%BD%E9%99%AA%E7%BB%83.png)  
+
 
 ### 8. AI人事
 岗位管理、自动招聘、AI面试、面试报告与数据导出  
-![AI人事截图](ReadMepicture/岗位创建.png)  
-![AI人事截图](ReadMepicture/自动面试1.png)
-![AI人事截图](ReadMepicture/自动面2.png)
-![AI人事截图](ReadMepicture/自动面试3.png)
-![AI人事截图](ReadMepicture/自动面试4.png)
-![AI人事截图](ReadMepicture/自动面试.png)
+![AI人事截图](https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/%E8%87%AA%E5%8A%A8%E9%9D%A2%E8%AF%951.png)  
+![AI人事截图](https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/%E8%87%AA%E5%8A%A8%E9%9D%A2%E8%AF%95.png)
+
 
 ### 9. AI思维导图
 自动生成结构化思维导图  
-![思维导图截图](ReadMepicture/思维导图.png)  
+![思维导图截图](https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/%E6%80%9D%E7%BB%B4%E5%AF%BC%E5%9B%BE.png)  
 
 ### 10. 知识库（RAG & 向量）
 知识库管理、训练、智能切片、向量检索、多知识库挂载  
-![知识库截图](ReadMepicture/向量知识库.png)  
-![知识库截图](ReadMepicture/Rag知识库.png)
-![知识库截图](ReadMepicture/检索测试.png)  
+![知识库截图](https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/%E5%90%91%E9%87%8F%E7%9F%A5%E8%AF%86%E5%BA%93.png)  
+
 
 ### 11. OEM & AI智能体
 品牌授权、自定义智能体模型、文件解析、网页/公众号/API调用  
-![OEM截图](ReadMepicture/1.png)  
-![AI智能体截图](ReadMepicture/Ai智能体.png)
-![AI智能体截图](ReadMepicture/新增Coze智能体.png)
-![AI智能体截图](ReadMepicture/Coze工作流.png)
-![AI智能体截图](ReadMepicture/新增Ai智能体.png)
-![AI智能体截图](ReadMepicture/智能体知识库绑定.png)
-![AI智能体截图](ReadMepicture/智能体模型参数设定.png)  
-![AI智能体截图](ReadMepicture/智能体界面配置.png)
-![AI智能体截图](ReadMepicture/智能体发布.png)
-![AI智能体截图](ReadMepicture/智能体能力.png)
-![AI智能体截图](ReadMepicture/智能体设定.png)
-![AI智能体截图](ReadMepicture/OEm.png)
+![OEM截图](https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/Ai%E6%99%BA%E8%83%BD%E4%BD%93.png)  
+![AI智能体截图](https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/%E6%96%B0%E5%A2%9EAi%E6%99%BA%E8%83%BD%E4%BD%93.png)
+![AI智能体截图](https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/%E6%99%BA%E8%83%BD%E4%BD%93%E5%8F%91%E5%B8%83.png)
 
 
-## 👥 企业微信群
 
-欢迎加入我们的 **企业微信群**，获取以下支持内容：
+## 贡献指南
 
-- 📢 第一时间收到产品更新与公告  
-- 🧩 获取使用指导、最佳实践与常见问题解答  
-- 🆘 技术&售后支持（工作日在线）  
-- 🤝 与其他站长/开发者交流经验，互通资源  
+1. Fork 项目
+2. 创建分支 (`git checkout -b feature/amazing-feature`)
+3. 提交更改 (`git commit -m 'feat: add amazing feature'`)
+4. 推送分支 (`git push origin feature/amazing-feature`)
+5. 提交 Pull Request
 
-### 📱 扫码加入
+## 📢 特别通知
 
-请使用微信扫描下方二维码进群：
-![企微二维码](ReadMepicture/微信图片_20251126175332_1015_55.png)
+**`******FORK大于3次，可免费获得商业授权码******`**
+
+
+### Commit 类型
+
+- `feat`: 新功能
+- `fix`: 修复问题
+- `docs`: 文档更新
+- `style`: 代码格式调整
+- `refactor`: 代码重构
+- `perf`: 性能优化
+- `test`: 测试相关
+- `chore`: 构建过程或辅助工具变动
+
+## 许可证
+
+本项目采用自定义双重许可证:
+
+- **社区版许可**: 可用于学习、研究和非商业用途
+- **商业许可**: 如需商业使用，请联系https://imai.work/ 
+
+## Star 历史
+
+[![Star History Chart](https://api.star-history.com/svg?repos=imai-work/imai-work&type=Date)](https://star-history.com/#imai-work/imai-work&Date)
+
+## 支持项目
+
+如果您觉得项目有价值，欢迎给我们 Star ⭐ ，给与Star后凭截图获取项目所有宣传PPT源文件、PSD、sketch源文件:
+
+<p align="center">
+  <img src="https://update.imai.work/uploads/images/20251205/202512051347209ad369588.png" width="600" alt="打赏码">
+</p>
+
+## 联系我们
+
+- [GitHub Issues](https://github.com/imai-work/imai-work/issues)
+- [官方社区](https://imai.fan)
+- [商务合作](https://imai.work/ )
