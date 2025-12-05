@@ -1,4 +1,6 @@
-<img src="ReadMepicture/e3878c24-77be-4db1-8046-14cf7e7a0f42.png" alt="IMAI愿景" width="90%" />
+<p align="center">
+  <a href="https://imai.work" target="_blank"><img src="https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/e3878c24-77be-4db1-8046-14cf7e7a0f42.png" width="100%" alt="IMAI.WORK Logo" /></a>
+</p>
 
 <img src="https://update.imai.work/uploads/images/20251127/20251127184259314505623.png" alt="IMAI.WORK开源系统联系方式" width="90%" />
 
@@ -38,9 +40,7 @@
 
 
 
-<p align="center">
-  <a href="https://imai.work" target="_blank"><img src="https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/e3878c24-77be-4db1-8046-14cf7e7a0f42.png" width="100%" alt="IMAI.WORK Logo" /></a>
-</p>
+
 
 <p align="center">
 <a href="https://yijianshi.feishu.cn/space/preview/docx/WN4Fd4Yk3o6WEKxGKAWcvlVtnlf" target="_blank">在线演示</a>｜
