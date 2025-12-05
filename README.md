@@ -1,10 +1,7 @@
-<p align="center">
-  <a href="https://imai.work" target="_blank"><img src="https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/e3878c24-77be-4db1-8046-14cf7e7a0f42.png" width="100%" alt="IMAI.WORK Logo" /></a>
-</p>
 
 ---
 
-<table>
+<table width="100%" align="center" >
   <tr>
     <td width="100%" align="center">
       <a href="https://gitee.com/activity/2025opensource?ident=IBYOKG">
@@ -22,6 +19,15 @@
 </table>
 
 ---
+
+
+
+
+
+<p align="center">
+  <a href="https://imai.work" target="_blank"><img src="https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/e3878c24-77be-4db1-8046-14cf7e7a0f42.png" width="100%" alt="IMAI.WORK Logo" /></a>
+</p>
+
 
 
 
