@@ -1,8 +1,8 @@
 
 ---
 
-<table width="100%" align="center" >
-  <tr>
+<table>
+  <tr  width="100%" align="center" >
     <td width="100%" align="center">
       <a href="https://gitee.com/activity/2025opensource?ident=IBYOKG">
         <img src="https://img.shields.io/badge/🔥_Gitee_2025-年度投票-FF4B2B?style=for-the-badge&logo=gitee&logoColor=white" height="40">
