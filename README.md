@@ -2,13 +2,11 @@
   <a href="https://imai.work" target="_blank"><img src="https://gitee.com/tsinghua-open/imaiwork/raw/master/ReadMepicture/e3878c24-77be-4db1-8046-14cf7e7a0f42.png" width="100%" alt="IMAI.WORK Logo" /></a>
 </p>
 
-
-
-
 ---
+
 <table>
   <tr>
-    <td width="50%" align="center">
+    <td width="100%" align="center">
       <a href="https://gitee.com/activity/2025opensource?ident=IBYOKG">
         <img src="https://img.shields.io/badge/🔥_Gitee_2025-年度投票-FF4B2B?style=for-the-badge&logo=gitee&logoColor=white" height="40">
       </a>
@@ -20,20 +18,10 @@
          <img src="https://img.shields.io/badge/立即投票-点击跳转-FF416C?style=flat-square">
       </a>
     </td>
-    <td width="50%" align="center">
-      <a href="https://imai.fan/">
-        <img src="https://img.shields.io/badge/🤖_AI_定制服务-免费提供-3A1C71?style=for-the-badge&logo=openai&logoColor=white" height="40">
-      </a>
-      <br><br>
-      <strong>欢迎提出宝贵的需求</strong><br>
-      <span style="font-size: 12px; color: #666;">团队提供免费的 AI 定制服务</span>
-      <br><br>
-      <a href="https://imai.fan/">
-         <img src="https://img.shields.io/badge/联系我们-点击跳转-blueviolet?style=flat-square">
-      </a>
-    </td>
-  </tr>
+
 </table>
+
+---
 
 
 
