@@ -108,7 +108,7 @@ IMAI.WORK 是一款专为 B2B 企业设计的全自动 AI 获客开源系统。�
 
 ```bash
 # 克隆仓库
-git clone https://github.com/imai-work/imai-work.git
+git clone https://gitee.com/tsinghua-open/imaiwork.git
 
 # 进入项目目录
 cd imai-work
@@ -250,6 +250,6 @@ https://yijianshi.feishu.cn/wiki/K4VdwEtb7ikiOnkmv2ScIX67nGf?from=from_copylink
 
 ## 联系我们
 
-- [GitHub Issues](https://github.com/imai-work/imai-work/issues)
+- [GitHub Issues](https://gitee.com/tsinghua-open/imaiwork.git/issues)
 - [官方社区](https://imai.fan)
 - [商务合作](https://imai.work/ )
