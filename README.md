@@ -220,7 +220,7 @@ https://yijianshi.feishu.cn/wiki/K4VdwEtb7ikiOnkmv2ScIX67nGf?from=from_copylink
 
 ## 📢 特别通知
 
-**`******提issues大于3次，可免费获得商业授权码******`**
+**`******提Pull Requets大于3次，可免费获得商业授权码******`**
 
 
 ### Commit 类型
