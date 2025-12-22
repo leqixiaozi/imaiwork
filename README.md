@@ -3,7 +3,7 @@
 如果您觉得项目有价值，欢迎给我们 Star ⭐ ，给与Star后凭截图获取项目所有宣传PPT源文件、PSD、sketch源文件:
 
 <p align="center">
-  <https://update.imai.work/uploads/images/20251222/202512221644499a6830921.jpg" width="800" alt="打赏码">
+ ![输入图片说明](https://update.imai.work/uploads/images/20251222/202512221644499a6830921.jpg)
 </p>
 
 
