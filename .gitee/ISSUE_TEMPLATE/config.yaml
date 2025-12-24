@@ -78,7 +78,7 @@ body:
   - type: textarea
     id: alternative-solutions
     attributes:
-      label: 替代方案
+      label: 当前替代方案
       description: 您是否考虑过其他解决方案?目前是如何处理的?
       placeholder: |
         例如:
@@ -98,19 +98,6 @@ body:
         - 低 - 锦上添花,不着急
     validations:
       required: true
-
-  - type: textarea
-    id: affected-users
-    attributes:
-      label: 影响范围
-      description: 这个需求会影响多少用户?哪些用户群体?
-      placeholder: |
-        例如:
-        - 影响所有企业版用户(约 50+ 家企业)
-        - 主要影响数据管理员角色
-        - 预计 80% 的用户会使用此功能
-    validations:
-      required: false
 
   - type: textarea
     id: additional-context
