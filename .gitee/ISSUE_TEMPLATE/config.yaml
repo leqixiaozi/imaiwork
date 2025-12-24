@@ -1,7 +1,9 @@
 name: 需求提交
 description: 向项目提交功能需求或改进建议
 title: "[需求]: "
-labels: ["需求"]
+labels: ["需求", "待评估"]
+assignees:
+  - gitee
 body:
   - type: markdown
     attributes:
@@ -65,7 +67,7 @@ body:
     id: expected-solution
     attributes:
       label: 期望的解决方案
-      description: 描述您期望的实现方式或功能表现(可选)
+      description: 描述您期望的实现方式或功能表现
       placeholder: |
         例如:
         - 支持 Excel/CSV 文件导入
