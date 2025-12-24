@@ -1,43 +1,149 @@
-name: 功能建议
-description: 对本项目提出一个功能建议
-title: "[功能建议]: "
-labels: ["enhancement"]
+name: 需求提交
+description: 向项目提交功能需求或改进建议
+title: "[需求]: "
+labels: ["需求"]
 body:
   - type: markdown
     attributes:
       value: |
-        感谢提出功能建议，我们将仔细考虑！
-  - type: textarea
-    id: related-problem
+        ## 👋 感谢您提交需求!
+        
+        请详细描述您的需求,这将帮助我们更好地理解并评估实现的可行性。
+        
+  - type: dropdown
+    id: requirement-type
     attributes:
-      label: 你的功能建议是否和某个问题相关？
-      description: 清晰并简洁地描述问题是什么，例如，当我...时，我总是感到困扰。
-    validations:
-      required: false
-  - type: textarea
-    id: desired-solution
-    attributes:
-      label: 你希望看到什么解决方案？
-      description: 清晰并简洁地描述你希望发生的事情。
+      label: 需求分类
+      description: 请选择需求类型
+      options:
+        - 功能需求
+        - 性能优化
+        - 用户体验改进
+        - 接口/API需求
+        - 其他
     validations:
       required: true
+
   - type: textarea
-    id: alternatives
+    id: requirement-description
     attributes:
-      label: 你考虑过哪些替代方案？
-      description: 清晰并简洁地描述你考虑过的任何替代解决方案或功能。
+      label: 需求描述
+      description: 清晰、简洁地描述您的需求内容
+      placeholder: |
+        例如:希望增加"批量导入"功能,可以一次性导入1000条数据。
+    validations:
+      required: true
+
+  - type: textarea
+    id: requirement-scenario
+    attributes:
+      label: 需求场景
+      description: 描述在什么场景下需要这个功能,遇到了什么问题
+      placeholder: |
+        例如:
+        - 客户有大量历史数据需要导入系统
+        - 目前只能手动一条条添加,效率太低
+        - 每次导入需要花费2-3小时
+    validations:
+      required: true
+
+  - type: textarea
+    id: requirement-value
+    attributes:
+      label: 需求价值
+      description: 说明实现这个需求能带来什么价值或解决什么痛点
+      placeholder: |
+        例如:
+        - 提升客户使用效率 10 倍
+        - 降低客户使用门槛
+        - 有 10+ 客户有类似需求
+        - 预计可提升用户满意度 30%
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-solution
+    attributes:
+      label: 期望的解决方案
+      description: 描述您期望的实现方式或功能表现(可选)
+      placeholder: |
+        例如:
+        - 支持 Excel/CSV 文件导入
+        - 提供导入模板下载
+        - 导入前进行数据校验
+        - 显示导入进度条
     validations:
       required: false
+
+  - type: textarea
+    id: alternative-solutions
+    attributes:
+      label: 替代方案
+      description: 您是否考虑过其他解决方案?目前是如何处理的?
+      placeholder: |
+        例如:
+        - 目前通过 API 接口手动调用导入
+        - 考虑过使用第三方工具,但不够便捷
+    validations:
+      required: false
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: 优先级评估
+      description: 您认为这个需求的紧急程度如何?
+      options:
+        - 高 - 急需,影响核心业务
+        - 中 - 重要,但可以等待
+        - 低 - 锦上添花,不着急
+    validations:
+      required: true
+
+  - type: textarea
+    id: affected-users
+    attributes:
+      label: 影响范围
+      description: 这个需求会影响多少用户?哪些用户群体?
+      placeholder: |
+        例如:
+        - 影响所有企业版用户(约 50+ 家企业)
+        - 主要影响数据管理员角色
+        - 预计 80% 的用户会使用此功能
+    validations:
+      required: false
+
   - type: textarea
     id: additional-context
     attributes:
-      label: 你有其他上下文或截图吗？
-      description: 在此处添加有关功能请求的任何其他上下文或截图。
+      label: 补充信息
+      description: 其他相关信息、截图、参考资料等
+      placeholder: |
+        - 可以添加截图、原型图
+        - 可以提供竞品参考
+        - 可以附上相关文档链接
     validations:
       required: false
+
   - type: checkboxes
+    id: contribution-intent
     attributes:
-      label: 意向参与贡献
+      label: 参与意向
+      description: 您是否有意向参与需求的实现?
       options:
-        - label: 我有意向参与具体功能的开发实现并将代码贡献回到上游社区
+        - label: 我愿意参与需求讨论和方案设计
           required: false
+        - label: 我有意向参与具体功能的开发实现并将代码贡献回社区
+          required: false
+        - label: 我可以提供测试和反馈
+          required: false
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: 确认事项
+      description: 提交前请确认
+      options:
+        - label: 我已经搜索过现有的 Issues,确认这不是重复需求
+          required: true
+        - label: 我已经阅读过项目文档,确认当前版本没有此功能
+          required: true
