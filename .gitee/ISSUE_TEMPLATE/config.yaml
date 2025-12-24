@@ -3,12 +3,7 @@ description: 向项目提交功能需求或改进建议
 title: "[需求]: "
 labels: ["需求"]
 body:
-  - type: markdown
-    attributes:
-      value: |
-        ## 👋 感谢您提交需求!
-        
-        请详细描述您的需求,这将帮助我们更好地理解并评估实现的可行性。
+
         
   - type: dropdown
     id: requirement-type
@@ -123,7 +118,12 @@ body:
           required: false
         - label: 我可以提供测试和反馈
           required: false
-
+  - type: markdown
+    attributes:
+      value: |
+        ## 👋 感谢您提交需求!
+        
+        请详细描述您的需求,这将帮助我们更好地理解并评估实现的可行性。
   - type: checkboxes
     id: terms
     attributes:
