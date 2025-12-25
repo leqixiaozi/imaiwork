@@ -23,38 +23,17 @@ body:
     id: requirement-description
     attributes:
       label: 需求描述
-      description: 清晰、简洁地描述您的需求内容
-      placeholder: |
-        例如:希望增加"批量导入"功能,可以一次性导入1000条数据。
-    validations:
-      required: true
-
-  - type: textarea
-    id: requirement-scenario
-    attributes:
-      label: 需求场景
-      description: 描述在什么场景下需要这个功能,遇到了什么问题
-      placeholder: |
+      description: 清晰、简洁地描述您的需求内容，描述在什么场景下需要这个功能,遇到了什么问题
+            placeholder: |
         例如:
+        - 希望增加"批量导入"功能,可以一次性导入1000条数据。
         - 客户有大量历史数据需要导入系统
         - 目前只能手动一条条添加,效率太低
         - 每次导入需要花费2-3小时
     validations:
       required: true
 
-  - type: textarea
-    id: requirement-value
-    attributes:
-      label: 需求价值
-      description: 说明实现这个需求能带来什么价值或解决什么痛点
-      placeholder: |
-        例如:
-        - 提升客户使用效率 10 倍
-        - 降低客户使用门槛
-        - 有 10+ 客户有类似需求
-        - 预计可提升用户满意度 30%
-    validations:
-      required: true
+
 
   - type: textarea
     id: expected-solution
@@ -124,13 +103,4 @@ body:
         ## 👋 感谢您提交需求!
         
         请详细描述您的需求,这将帮助我们更好地理解并评估实现的可行性。
-  - type: checkboxes
-    id: terms
-    attributes:
-      label: 确认事项
-      description: 提交前请确认
-      options:
-        - label: 我已经搜索过现有的 Issues,确认这不是重复需求
-          required: true
-        - label: 我已经阅读过项目文档,确认当前版本没有此功能
-          required: true
+ 
