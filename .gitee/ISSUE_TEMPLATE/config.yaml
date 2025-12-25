@@ -3,8 +3,6 @@ description: 向项目提交功能需求或改进建议
 title: "[需求]: "
 labels: ["需求"]
 body:
-
-        
   - type: dropdown
     id: requirement-type
     attributes:
@@ -23,17 +21,15 @@ body:
     id: requirement-description
     attributes:
       label: 需求描述
-      description: 清晰、简洁地描述您的需求内容，描述在什么场景下需要这个功能,遇到了什么问题
-            placeholder: |
+      description: 清晰、简洁地描述您的需求内容,说明在什么场景下需要这个功能,遇到了什么问题
+      placeholder: |
         例如:
-        - 希望增加"批量导入"功能,可以一次性导入1000条数据。
+        - 希望增加"批量导入"功能,可以一次性导入 1000 条数据
         - 客户有大量历史数据需要导入系统
-        - 目前只能手动一条条添加,效率太低
-        - 每次导入需要花费2-3小时
+        - 目前只能手动逐条添加,效率太低
+        - 每次导入需要花费 2-3 小时
     validations:
       required: true
-
-
 
   - type: textarea
     id: expected-solution
@@ -93,14 +89,14 @@ body:
       options:
         - label: 我愿意参与需求讨论和方案设计
           required: false
-        - label: 我有意向参与具体功能的开发实现并将代码贡献回社区
+        - label: 我有意向参与具体功能的开发实现,并将代码贡献回社区
           required: false
         - label: 我可以提供测试和反馈
           required: false
+
   - type: markdown
     attributes:
       value: |
         ## 👋 感谢您提交需求!
         
         请详细描述您的需求,这将帮助我们更好地理解并评估实现的可行性。
- 
