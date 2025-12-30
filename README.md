@@ -74,7 +74,7 @@ IMAI.WORK 是一款专为 B2B 企业设计的全自动 AI 获客开源系统。�
 
 - ✌️ 研发圈子唯一清华系出身团队
 - ✌️ [国家级科技型中小企业](https://www.qcc.com/firm/17578057eee21e6f5f9b5f9a330eb860.html)
-- ✌️ [国家级AI手机应用专利6项，已公开2项](https://www.qcc.com/zhuanliDetail/4a7f394a079cbcdc3c4f677c39a087fa.html)
+- ✌️ [国家级AI手机应用专利6项，已公开3项](https://www.qcc.com/zhuanliDetail/4a7f394a079cbcdc3c4f677c39a087fa.html)
 - 🏆 技术圈gitee最具价值开源项目
 
 ### 国家级权威背书
