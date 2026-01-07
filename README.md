@@ -262,3 +262,5 @@ https://yijianshi.feishu.cn/wiki/K4VdwEtb7ikiOnkmv2ScIX67nGf?from=from_copylink
 
 ## 优秀开源项目及社区推荐
 - [translate.js ](https://gitee.com/mail_osc/translate )两行js实现html全自动翻译，页面无需改动，无语言配置文件，无API Key，对SEO友好！
+
+- [ruoyi-ai ](https://gitee.com/ageerle/ruoyi-ai )一个全栈式 AI 开发平台，旨在帮助开发者快速构建和部署个性化的 AI 应用。
