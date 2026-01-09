@@ -5,7 +5,7 @@ export function getAssistantModelList(params: any) {
     return request.get({ url: "/assistants.assistants/lists", params });
 }
 
-// 助手模型列表
+// 助手模型详情
 export function getAssistantModelDetail(params: any) {
     return request.get({ url: "/assistants.assistants/detail", params });
 }
